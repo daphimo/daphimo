@@ -1,0 +1,83 @@
+
+{
+  "username": "daphimo",
+  "name": "Deepak",
+  "role": "Fullstack Developer | Shopify & Headless Commerce",
+  "location": "Surat, India",
+  "about": [
+    "Building fullstack applications and custom Shopify experiences",
+    "Exploring headless commerce, React and modern frontend architecture",
+    "Shipping ecommerce projects, developer tools and open-source work",
+    "6+ years of experience building for the web"
+  ],
+  "stack": [
+    "Shopify",
+    "Liquid",
+    "React",
+    "Hydrogen",
+    "Remix",
+    "JavaScript",
+    "TypeScript",
+    "Tailwind CSS",
+    "HTML",
+    "CSS",
+    "Node.js",
+    "Supabase",
+    "Git",
+    "WordPress",
+    "WooCommerce",
+    "Vite"
+  ],
+  "projects": [
+    {
+      "name": "Deepak Sharma",
+      "url": "https://github.com/daphimo/Deepak-Sharma",
+      "description": "CodeNirmata portfolio for Shopify storefront development and full-stack web work.",
+      "language": "TypeScript",
+      "tags": [
+        "Portfolio",
+        "React",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Skills Bright",
+      "url": "https://github.com/daphimo/skills-bright",
+      "description": "Advanced HR Services",
+      "language": "TypeScript",
+      "tags": [
+        "HR Services",
+        "TypeScript",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Marketplace Calculator",
+      "url": "https://github.com/daphimo/Marketplace-Calculator",
+      "description": "Marketplace price calculator for estimating listing prices, fees, settlements, and order profit.",
+      "language": "TypeScript",
+      "tags": [
+        "Calculator",
+        "TypeScript",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Kalpana Creation",
+      "url": "https://github.com/daphimo/Kalpana-Creation",
+      "description": null,
+      "language": "Liquid",
+      "tags": [
+        "Shopify",
+        "Liquid",
+        "Theme"
+      ]
+    }
+  ],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/daphimo",
+    "linkedin": "",
+    "email": ""
+  }
+}
