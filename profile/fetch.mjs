@@ -15,7 +15,7 @@ const end = new Date();
 const start = new Date(end);
 start.setUTCFullYear(end.getUTCFullYear() - 1);
 const isoDay = (date) => date.toISOString().slice(0, 10);
-const query = `query($login:String!){ user(login:$login){ name login followers{totalCount} repositories(ownerAffiliations:OWNER, first:100, privacy:PUBLIC){totalCount nodes{name stargazerCount primaryLanguage{name} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}} contributionsCollection(from:"${isoDay(start)}T00:00:00Z",to:"${isoDay(end)}T23:59:59Z"){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}} totalCommitContributions restrictedContributionsCount} pullRequests(first:100,states:MERGED){totalCount} issues(first:100,states:CLOSED){totalCount} } }`;
+const query = `query($login:String!){ user(login:$login){ name login createdAt followers{totalCount} repositories(ownerAffiliations:OWNER, first:100, privacy:PUBLIC){totalCount nodes{name stargazerCount primaryLanguage{name} languages(first:10,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}}}} contributionsCollection(from:"${isoDay(start)}T00:00:00Z",to:"${isoDay(end)}T23:59:59Z"){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}} totalCommitContributions restrictedContributionsCount} pullRequests(first:100,states:MERGED){totalCount} issues(first:100,states:CLOSED){totalCount} } }`;
 
 try {
   const response = await fetch('https://api.github.com/graphql', {
@@ -52,8 +52,9 @@ try {
     } catch { return { ...project, detectedLanguage: null, repositoryDescription: null, stars: null, available: false }; }
   }));
   const data = {
-    source: 'github', fetchedAt: new Date().toISOString(), followers: user.followers.totalCount,
+    source: 'github', fetchedAt: new Date().toISOString(), createdAt: user.createdAt, followers: user.followers.totalCount,
     contributions: contributions.contributionCalendar.totalContributions,
+    activeDays: days.filter((day) => day.contributionCount > 0).length,
     commits: contributions.totalCommitContributions, pullRequests: user.pullRequests.totalCount,
     issues: user.issues.totalCount, stars: repositories.reduce((sum, repo) => sum + repo.stargazerCount, 0),
     repositories: user.repositories.totalCount, currentStreak, longestStreak: longest,

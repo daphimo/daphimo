@@ -1,21 +1,43 @@
-# Deepak · Fullstack Developer | Shopify & Headless Commerce
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-hero-dark.svg"><img src="profile/cards/fathom-hero-light.svg" alt="Cinematic underwater illustration for Deepak, with a contribution-grown reef and fish named for the four featured public repositories." width="1280" style="max-width:100%;height:auto"></picture>
+</p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="Deepak, Fullstack Developer | Shopify &amp; Headless Commerce, Surat, India, and a pixel portrait" width="1280" style="max-width:100%;height:auto"></picture>
+<p align="center"><strong>Deepak</strong> · Fullstack Developer | Shopify &amp; Headless Commerce<br>Surat, India · <a href="https://github.com/daphimo">GitHub · @daphimo</a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Terminal style profile summary with animated commit messages" width="1280" style="max-width:100%;height:auto"></picture>
+**On the surface.** Building fullstack applications and custom Shopify experiences
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Animated technology stack tiles" width="1280" style="max-width:100%;height:auto"></picture>
+**Currently diving into:** Exploring headless commerce, React and modern frontend architecture
 
-<div style="display:flex;gap:1%;align-items:flex-start"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub commits, pull requests, issues, stars, and repository statistics" width="630" style="max-width:100%;height:auto"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Language distribution shown as a 100 square grid" width="630" style="max-width:100%;height:auto"></picture></div>
+<sub>In the kit: Shopify · Liquid · React · Hydrogen · Remix · JavaScript · TypeScript · Tailwind CSS · HTML · CSS · Node.js · Supabase · Git · WordPress · WooCommerce · Vite</sub>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution calendar with total and streak summaries" width="1280" style="max-width:100%;height:auto"></picture>
+#### Dive log
 
-## Projects
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-dive-dark.svg"><img src="profile/cards/fathom-dive-light.svg" alt="Underwater dive log from 2025-12-29 through 2026-12-29: 165 contributions and 38 active days. Includes a cumulative descent, language distribution, account metrics and repository sonar." width="1280" style="max-width:100%;height:auto"></picture>
+</p>
 
-<div style="display:flex;flex-wrap:wrap;gap:1%">[<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="Deepak Sharma project card linking to https://github.com/daphimo/Deepak-Sharma" width="300" style="max-width:100%;height:auto"></picture>](https://github.com/daphimo/Deepak-Sharma) [<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="Skills Bright project card linking to https://github.com/daphimo/skills-bright" width="300" style="max-width:100%;height:auto"></picture>](https://github.com/daphimo/skills-bright) [<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Marketplace Calculator project card linking to https://github.com/daphimo/Marketplace-Calculator" width="300" style="max-width:100%;height:auto"></picture>](https://github.com/daphimo/Marketplace-Calculator) [<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="Kalpana Creation project card linking to https://github.com/daphimo/Kalpana-Creation" width="300" style="max-width:100%;height:auto"></picture>](https://github.com/daphimo/Kalpana-Creation)</div>
+<details>
+<summary><sub>Reading the dive log</sub></summary>
 
-## Links
+- **The descent:** one metre per contribution, accumulated across 2025-12-29 through 2026-12-29. Bubbles mark days with at least one contribution.
+- **The reef:** each branch represents a week; its height follows that week’s contribution total, and its polyps mark active days.
+- **The logbook:** maximum depth is the contribution total. Other entries show active days, longest streak and dates, followers, public stars, and GitHub account age.
+- **Species spotted:** language share is calculated from byte sizes across public repositories.
+- **On sonar:** the four featured public repositories are shown with their fetched star counts.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/links-dark.svg"><img src="profile/cards/links-light.svg" alt="GitHub profile link card" width="1280" style="max-width:100%;height:auto"></picture>
+</details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Animated git push progress bar and completion message" width="960" style="max-width:100%;height:auto"></picture>
+#### Sightings
+
+- **[Deepak Sharma](https://github.com/daphimo/Deepak-Sharma)** — CodeNirmata portfolio for Shopify storefront development and full-stack web work.  
+  <sub>TypeScript · ★ 0</sub>
+- **[Skills Bright](https://github.com/daphimo/skills-bright)** — Advanced HR Services  
+  <sub>TypeScript · ★ 0</sub>
+- **[Marketplace Calculator](https://github.com/daphimo/Marketplace-Calculator)** — Marketplace price calculator for estimating listing prices, fees, settlements, and order profit.  
+  <sub>TypeScript · ★ 0</sub>
+- **[Kalpana Creation](https://github.com/daphimo/Kalpana-Creation)** — No repository description provided by GitHub.  
+  <sub>Liquid · ★ 0</sub>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-end-dark.svg"><img src="profile/cards/fathom-end-light.svg" alt="Underwater closing illustration for Deepak: a dive buoy and message bottle beside “Thanks for stopping by. Keep exploring. Keep building useful things.” Current contribution depth: 165 m in the sunlit zone." width="1280" style="max-width:100%;height:auto"></picture>
+</p>
