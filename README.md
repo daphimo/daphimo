@@ -13,13 +13,13 @@
 #### Dive log
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-dive-dark.svg"><img src="profile/cards/fathom-dive-light.svg" alt="Underwater dive log from 2025-12-29 through 2026-12-29: 168 contributions and 42 active days. Includes a cumulative descent, language distribution, account metrics and repository sonar." width="1280" style="max-width:100%;height:auto"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-dive-dark.svg"><img src="profile/cards/fathom-dive-light.svg" alt="Underwater dive log from 2025-12-30 through 2026-12-30: 170 contributions and 43 active days. Includes a cumulative descent, language distribution, account metrics and repository sonar." width="1280" style="max-width:100%;height:auto"></picture>
 </p>
 
 <details>
 <summary><sub>Reading the dive log</sub></summary>
 
-- **The descent:** one metre per contribution, accumulated across 2025-12-29 through 2026-12-29. Bubbles mark days with at least one contribution.
+- **The descent:** one metre per contribution, accumulated across 2025-12-30 through 2026-12-30. Bubbles mark days with at least one contribution.
 - **The reef:** each branch represents a week; its height follows that week’s contribution total, and its polyps mark active days.
 - **The logbook:** maximum depth is the contribution total. Other entries show active days, longest streak and dates, followers, public stars, and GitHub account age.
 - **Species spotted:** language share is calculated from byte sizes across public repositories.
@@ -39,5 +39,5 @@
   <sub>Liquid · ★ 0</sub>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-end-dark.svg"><img src="profile/cards/fathom-end-light.svg" alt="Underwater closing illustration for Deepak: a dive buoy and message bottle beside “Thanks for stopping by. Keep exploring. Keep building useful things.” Current contribution depth: 168 m in the sunlit zone." width="1280" style="max-width:100%;height:auto"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/fathom-end-dark.svg"><img src="profile/cards/fathom-end-light.svg" alt="Underwater closing illustration for Deepak: a dive buoy and message bottle beside “Thanks for stopping by. Keep exploring. Keep building useful things.” Current contribution depth: 170 m in the sunlit zone." width="1280" style="max-width:100%;height:auto"></picture>
 </p>
